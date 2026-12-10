@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Save Point Reviews</title>
+
+  <!-- 1. Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- 2. Simple Custom CSS for Dark & Purple Theme -->
+  <style>
+    body {
+      background-color: #05020c;
+      color: #f4eeff;
+      font-family: Arial, sans-serif;
+    }
+
+    .text-purple {
+      color: #9b5cff;
+    }
+
+    .bg-card {
+      background-color: #0d0818;
+      border: 1px solid #3b2a63;
+      transition: 0.2s;
+    }
+
+    .bg-card:hover {
+      border-color: #9b5cff;
+    }
+
+    .card-img-top {
+      height: 150px;
+      object-fit: cover;
+      background-color: #000;
+    }
+
+    .badge-purple {
+      border: 1px solid #9b5cff;
+      color: #c7a6ff;
+      background-color: transparent;
+    }
+
+    .btn-purple {
+      background-color: #9b5cff;
+      color: white;
+      border: none;
+    }
+
+    .btn-purple:hover {
+      background-color: #c7a6ff;
+      color: #05020c;
+    }
+  </style>
+</head>
+<body class="py-4">
+
+<div class="container">
+  <!-- Header -->
+  <h1 class="text-purple fw-bold">Save Point Reviews</h1>
+  <p class="text-secondary mb-4">A clean catalog of 10 popular games with IGN critic scores, Backloggd ratings, and quick reviews.</p>
+
+  <!-- Search Bar (Visual UI) -->
+  <input type="text" class="form-control bg-card text-white mb-4 p-3" placeholder="Browse the 10 games below...">
+
+  <!-- 3. Bootstrap Grid for the 10 Games -->
+  <div class="row g-3">
+
+    <!-- Game 1: GTA V -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg" class="card-img-top" alt="Grand Theft Auto V">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2013 · Open-world action</small>
+          <h5 class="card-title mt-1">Grand Theft Auto V</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 10</span>
+            <span class="badge badge-purple">BL: 4.0</span>
+          </div>
+          <p class="small text-secondary">Three playable criminals, a huge sun-baked Los Santos, and rotating heists.</p>
+          <a href="https://store.steampowered.com/app/271590/" target="_blank" class="btn btn-sm btn-purple mt-auto">Buy on Steam</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 2: GTA VI -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png" class="card-img-top" alt="Grand Theft Auto VI">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2026 · Open-world action</small>
+          <h5 class="card-title mt-1">Grand Theft Auto VI</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 10</span>
+            <span class="badge badge-purple">BL: 4.1</span>
+          </div>
+          <p class="small text-secondary">Jason and Lucia on the run across the vice-soaked state of Leonida.</p>
+          <a href="https://www.rockstargames.com/VI" target="_blank" class="btn btn-sm btn-purple mt-auto">Official Site</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 3: Minecraft -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg" class="card-img-top" alt="Minecraft">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2011 · Sandbox survival</small>
+          <h5 class="card-title mt-1">Minecraft</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 9.7</span>
+            <span class="badge badge-purple">BL: 4.4</span>
+          </div>
+          <p class="small text-secondary">Dig, build, and survive in an endless procedural block world.</p>
+          <a href="https://www.minecraft.net/" target="_blank" class="btn btn-sm btn-purple mt-auto">Official Site</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 4: Resident Evil 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg" class="card-img-top" alt="Resident Evil 4">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2023 · Survival horror</small>
+          <h5 class="card-title mt-1">Resident Evil 4 (2023)</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 10</span>
+            <span class="badge badge-purple">BL: 4.5</span>
+          </div>
+          <p class="small text-secondary">Leon Kennedy's rescue mission rebuilt with modern combat and tight pacing.</p>
+          <a href="https://store.steampowered.com/app/2050650/" target="_blank" class="btn btn-sm btn-purple mt-auto">Buy on Steam</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 5: Zelda Ocarina of Time -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg" class="card-img-top" alt="Ocarina of Time">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">1998 · Action-adventure</small>
+          <h5 class="card-title mt-1">Zelda: Ocarina of Time</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 10</span>
+            <span class="badge badge-purple">BL: 4.4</span>
+          </div>
+          <p class="small text-secondary">Link travels across seven years of Hyrule's history in this 3D classic.</p>
+          <a href="https://www.nintendo.com/" target="_blank" class="btn btn-sm btn-purple mt-auto">Nintendo Info</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 6: Portal -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400/header.jpg" class="card-img-top" alt="Portal">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2007 · Puzzle</small>
+          <h5 class="card-title mt-1">Portal</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 8.2</span>
+            <span class="badge badge-purple">BL: 4.1</span>
+          </div>
+          <p class="small text-secondary">Use a physics portal gun to escape test chambers while GLaDOS narrates.</p>
+          <a href="https://store.steampowered.com/app/400/" target="_blank" class="btn btn-sm btn-purple mt-auto">Buy on Steam</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 7: Portal 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/header.jpg" class="card-img-top" alt="Portal 2">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2011 · Puzzle</small>
+          <h5 class="card-title mt-1">Portal 2</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 9.5</span>
+            <span class="badge badge-purple">BL: 4.5</span>
+          </div>
+          <p class="small text-secondary">An expanded sequel featuring a full story, gel mechanics, and co-op.</p>
+          <a href="https://store.steampowered.com/app/620/" target="_blank" class="btn btn-sm btn-purple mt-auto">Buy on Steam</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 8: Red Dead Redemption 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg" class="card-img-top" alt="Red Dead Redemption 2">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2018 · Open-world western</small>
+          <h5 class="card-title mt-1">Red Dead Redemption 2</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 10</span>
+            <span class="badge badge-purple">BL: 4.8</span>
+          </div>
+          <p class="small text-secondary">Arthur Morgan and the Van der Linde gang as the Wild West closes in.</p>
+          <a href="https://store.steampowered.com/app/1174180/" target="_blank" class="btn btn-sm btn-purple mt-auto">Buy on Steam</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 9: God of War -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg" class="card-img-top" alt="God of War">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2018 · Action-adventure</small>
+          <h5 class="card-title mt-1">God of War (2018)</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 10</span>
+            <span class="badge badge-purple">BL: 4.3</span>
+          </div>
+          <p class="small text-secondary">Kratos and his son Atreus journey through brutal Norse realms.</p>
+          <a href="https://store.steampowered.com/app/1593500/" target="_blank" class="btn btn-sm btn-purple mt-auto">Buy on Steam</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 10: 007 First Light -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card bg-card h-100">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/header.jpg" class="card-img-top" alt="007 First Light">
+        <div class="card-body d-flex flex-column">
+          <small class="text-secondary">2026 · Action-stealth</small>
+          <h5 class="card-title mt-1">007 First Light</h5>
+          <div class="mb-2">
+            <span class="badge badge-purple">IGN: 9</span>
+            <span class="badge badge-purple">BL: 4.2</span>
+          </div>
+          <p class="small text-secondary">A young James Bond earning his 007 status, from the studio behind Hitman.</p>
+          <a href="https://store.steampowered.com/app/3768760/" target="_blank" class="btn btn-sm btn-purple mt-auto">Buy on Steam</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
